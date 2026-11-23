@@ -34,7 +34,7 @@
           "name": "自作PC",
           "brand": "None",
           "image": "links/custom-pc.jpg",
-          "note": "2017年頃に制作。Intel Core i7-8700, 32GB, GeForce GTX 1050 Ti"
+          "note": "2017年頃に制作。Cooler MasterのCube型ケース, Intel Core i7-8700, 32GB, GeForce GTX 1050 Ti"
         },
         {
           "name": "Thinkpad X270",
@@ -247,6 +247,12 @@
           "brand": "Sony",
           "image": "links/MDR-7506.jpg",
           "url": "https://www.sony.jp/pro-audio/products/MDR-7506/"
+        },
+        {
+          "name": "Beats Studio Buds +",
+          "brand": "Beats",
+          "image": "links/beats-studio-buds-plus.jpg",
+          "url": "https://www.beatsbydre.com/jp/earbuds/studio-buds-plus-wireless-noise-cancelling/MQLK3/transparent"
         }
       ]
     }
