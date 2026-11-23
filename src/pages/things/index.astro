@@ -11,7 +11,8 @@ interface Item {
   note?: string;
 }
 
-const categories: { name: string; items: Item[] }[] = things.categories;
+const categories: { name: string; description?: string; items: Item[] }[] =
+  things.categories.filter((category) => category.items.length > 0);
 
 const imageSrc = (file: string) =>
   /^https?:\/\//i.test(file) ? file : withBase(`/assets/products/${file}`);
@@ -27,6 +28,7 @@ const relFor = (url: string) =>
           {category.name}
           <span class="things-count">{category.items.length}</span>
         </h3>
+        {category.description && <p class="things-description">{category.description}</p>}
         <ul class="things-grid">
           {category.items.map((item) => {
             const Tag = item.url ? "a" : "div";

@@ -1,5 +1,5 @@
 {
-  "intro": "使っているもの、気に入っているもの。",
+  "intro": "使っているものをまとめています。",
   "categories": [
     {
       "name": "Audio",
@@ -19,24 +19,11 @@
           "note": "2026年購入"
         },
         {
-          "name": "UR12",
-          "brand": "Steinberg",
-          "image": "amazon/B00QY4RLRQ.jpg",
-          "url": "https://amazon.co.jp/dp/B00QY4RLRQ",
-          "note": "中古で購入。テレワーク時のマイク入力として利用"
-        },
-        {
           "name": "EarPods",
           "brand": "Apple",
           "image": "links/apple-earpods.jpg",
           "url": "https://www.apple.com/jp/shop/product/mwu53fe/a/earpods35-mm%E3%83%98%E3%83%83%E3%83%89%E3%83%95%E3%82%A9%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B0",
           "note": "リモート時のテレカン用に利用"
-        },
-        {
-          "name": "MDR-7506",
-          "brand": "Sony",
-          "image": "links/MDR-7506.jpg",
-          "url": "https://www.sony.jp/pro-audio/products/MDR-7506/"
         }
       ]
     },
@@ -46,7 +33,7 @@
         {
           "name": "自作PC",
           "brand": "None",
-          "image": null,
+          "image": "links/custom-pc.jpg",
           "note": "2017年頃に制作。Intel Core i7-8700, 32GB, GeForce GTX 1050 Ti"
         },
         {
@@ -145,6 +132,19 @@
           "brand": "無印良品",
           "image": "links/4550344303801.jpg",
           "url": "https://www.muji.com/jp/ja/store/cmdty/detail/4550344303801"
+        },
+        {
+          "name": "DILL WALLET (S)",
+          "brand": "PORTER",
+          "image": "links/porter-dill-wallet-s.jpg",
+          "url": "https://www.yoshidakaban.com/product/102287.html"
+        },
+        {
+          "name": "ABLE CARD CASE",
+          "brand": "PORTER",
+          "image": "links/porter-able-card-case.jpg",
+          "url": "https://www.yoshidakaban.com/product/104999.html",
+          "note": "名刺入れ"
         }
       ]
     },
@@ -188,13 +188,6 @@
           "note": "2024年にAtmosで購入"
         },
         {
-          "name": "990v3",
-          "brand": "New Balance",
-          "image": "links/newbalance-M990GY3.jpg",
-          "url": null,
-          "note": "2022年に出張先のカリフォルニアで購入"
-        },
-        {
           "name": "Lombard D212110",
           "brand": "Danner",
           "image": "amazon/B07DL4N46X.jpg",
@@ -210,6 +203,50 @@
           "brand": "Apple",
           "image": "links/apple-watch-se-1st.jpg",
           "url": "https://support.apple.com/ja-jp/111862"
+        },
+        {
+          "name": "Seiko 5 Automatic",
+          "brand": "Seiko",
+          "image": "links/seiko-5.jpg",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Archived",
+      "description": "もう使っていないもの。",
+      "items": [
+        {
+          "name": "HHKB Professional BT",
+          "brand": "PFU",
+          "image": "links/hhkb-bt.jpg",
+          "url": "https://happyhackingkb.com/jp/"
+        },
+        {
+          "name": "Sheldrake",
+          "brand": "Wexley",
+          "image": "links/wexley-sheldrake.jpg",
+          "url": "https://wexley.jp/products/sheldrake-cordura"
+        },
+        {
+          "name": "990v3",
+          "brand": "New Balance",
+          "image": "links/newbalance-M990GY3.jpg",
+          "url": null,
+          "note": "2022年に出張先のカリフォルニアにあるNB直営店で購入"
+        },
+        {
+          "name": "UR12",
+          "brand": "Steinberg",
+          "image": "amazon/B00QY4RLRQ.jpg",
+          "url": "https://amazon.co.jp/dp/B00QY4RLRQ",
+          "note": "中古で購入。テレワーク時のマイク入力として利用"
+        },
+        {
+          "name": "MDR-7506",
+          "brand": "Sony",
+          "image": "links/MDR-7506.jpg",
+          "url": "https://www.sony.jp/pro-audio/products/MDR-7506/"
         }
       ]
     }
